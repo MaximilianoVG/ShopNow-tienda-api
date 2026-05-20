@@ -1,5 +1,8 @@
 from fastapi import FastAPI
 from app.routers import clientes, productos, inventario, pedidos, auth
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # Creación de la aplicación FastAPI
 app = FastAPI(title="ShopNow API")
