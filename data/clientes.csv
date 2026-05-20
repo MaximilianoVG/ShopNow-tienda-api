@@ -1,0 +1,8 @@
+id_cliente,nombre,correo,telefono,direccion,fecha_registro,activo
+1,benavides,zared@gmail.com,5524335561,lomas alto de qro,2024-01-01,False
+2,valero max,maxbaby@gmail.com,4422338251,lomas alto de qro,2024-01-01,True
+3,Juan mecanico,meca@gmail.com,4421234567,cerro de la silla,2024-01-01,False
+4,Cristiano Ronaldo,cr7shhhhhuuuuuuu@hotchomail.com,4424558457,luxor egypt,2024-01-01,True
+5,chicarito hernandeez,chicha@hotchomail.com,4424558457,guada jalisco,2024-01-01,True
+6,felipe calderon,felifer@hotchomail.com,4424558457,palacio de hierro,2026-04-11,True
+7,Carlos Slim,slim@hotchomail.com,4424558457,calzada de los arcos,2026-04-12,True

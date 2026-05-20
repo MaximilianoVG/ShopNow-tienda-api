@@ -1,0 +1,6 @@
+id_pedido,id_cliente,productos,total,fecha_compra,activo
+1,4,"[{""id_producto"": 8, ""cantidad"": 5, ""precio_unitario"": 1500.0, ""subtotal"": 7500.0}]",7500.0,2026-04-15 03:34:51,True
+2,5,"[{""id_producto"": 9, ""cantidad"": 5, ""precio_unitario"": 2300.0, ""subtotal"": 11500.0}]",11500.0,2026-04-15 03:35:21,True
+3,5,"[{""id_producto"": 6, ""cantidad"": 1, ""precio_unitario"": 350.0, ""subtotal"": 350.0}]",350.0,2026-04-15 04:07:59,True
+4,4,"[{""id_producto"": 7, ""cantidad"": 1, ""precio_unitario"": 15000.0, ""subtotal"": 15000.0}]",15000.0,2026-04-15 04:07:59,True
+5,5,"[{""id_producto"": 8, ""cantidad"": 2, ""precio_unitario"": 1500.0, ""subtotal"": 3000.0}]",3000.0,2026-04-15 04:07:59,True

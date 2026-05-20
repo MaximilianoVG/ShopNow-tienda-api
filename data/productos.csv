@@ -1,0 +1,14 @@
+id_producto,nombre,precio,stock,categoria,activo
+1,Disco Peso pesado,300.0,60,Musica,False
+2,headphone,3400.0,7,General,False
+3,sonyerickson,2800.0,12,General,False
+4,lavadora,5400.0,35,General,False
+5,Pc Gamer ultimate,24300.0,0,General,False
+6,Vape electronico,350.0,6,General,False
+7,Laptop HP,15000.0,1,General,False
+8,GTA VI,1500.0,73,General,False
+9,GAME BOY,2300.0,41,Gaming,False
+10,Atari 1600,4800.0,76,Gaming,False
+11,iMac 2026,300.0,60,Musica,False
+12,Game boy colors,4800.0,76,Gaming,False
+13,AlienWare,30000.0,8,Electronica,True

@@ -1,0 +1,37 @@
+services:
+  shopnow:
+    build: .
+    ports:
+      - "8000:8000"
+    depends_on:
+      - rabbitmq
+    volumes:
+      - .:/app
+
+  worker:
+    build: .
+    command: python worker_pedidos.py
+    depends_on:
+      - rabbitmq
+    volumes:
+      - .:/app
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    ports:
+      - "5672:5672"
+      - "15673:15672"
+
+  postgres:
+    image: postgres:16
+    container_name: postgres_shopnow
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 1234
+      POSTGRES_DB: tienda_dev
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+volumes:
+  postgres_data:
